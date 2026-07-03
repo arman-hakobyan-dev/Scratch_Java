@@ -16,6 +16,7 @@ public class Lesson1 {
 
         long b = 4444234324324324L;
         System.out.println(b);
+        System.out.println(b);
 
         float f = 3.14F;
         double d = 3.14;
